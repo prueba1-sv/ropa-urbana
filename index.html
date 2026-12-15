@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZAZ // ARCHIVO · STREETWEAR · VINTAGE</title>
+  <meta name="description" content="Marca de ropa alternativa y prendas urbanas. Catálogo curado de Archivo, Streetwear y Vintage con agendamiento de showroom privado." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ticker superior -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>ZAZ STUDIO // DROP 04 DISPONIBLE // ARCHIVO · STREETWEAR · VINTAGE // SHOWROOM CON CITA PREVIA // PIEZAS ÚNICAS 1 OF 1 //</span>
+      <span>ZAZ STUDIO // DROP 04 DISPONIBLE // ARCHIVO · STREETWEAR · VINTAGE // SHOWROOM CON CITA PREVIA // PIEZAS ÚNICAS 1 OF 1 //</span>
+    </div>
+  </div>
+
+  <!-- Navegación -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo">ZAZ<span>®</span></a>
+
+      <nav class="nav" id="mainNav">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#categorias">Curaduría</a>
+        <a href="#agendar">Agendar Cita</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="btn-selection" id="openDrawerBtn" aria-label="Ver selección para cita">
+          <span>Selección</span>
+          <span class="badge" id="selectionCount">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- Hero Brutalista / Urbano -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow">[001] CULTURA URBANA &amp; CURADURÍA TEXTIL</p>
+          <h1>SILUETAS DE <span>ARCHIVO</span>, CÓDIGO <span>STREET</span> &amp; ALMA <span>VINTAGE</span>.</h1>
+          <p class="hero__desc">
+            Selección independiente de piezas raras, heavy-weight streetwear y hallazgos vintage intervenidos. Explora el listado, guarda tus piezas favoritas y agenda tu sesión privada de prueba o compra.
+          </p>
+          <div class="hero__cta">
+            <a href="#catalogo" class="btn btn--primary">Explorar Catálogo</a>
+            <a href="#agendar" class="btn btn--outline">Agendar Showroom</a>
+          </div>
+          <div class="hero__stats">
+            <div>
+              <strong>100%</strong>
+              <span>Piezas verificadas</span>
+            </div>
+            <div>
+              <strong>03</strong>
+              <span>Líneas curatoriales</span>
+            </div>
+            <div>
+              <strong>1:1</strong>
+              <span>Atención privada</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__card">
+            <div class="hero__card-tag">FEATURED // ARCHIVO 2004</div>
+            <svg viewBox="0 0 400 460" class="garment-illustration" role="img" aria-label="Ilustración técnica de chaqueta utilitaria de archivo">
+              <defs>
+                <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+                  <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#262626" stroke-width="1"/>
+                </pattern>
+              </defs>
+              <rect width="400" height="460" fill="url(#grid)" />
+              <!-- Technical Jacket Vector -->
+              <g stroke="#e5e5e5" stroke-width="2.2" fill="none" stroke-linejoin="round">
+                <!-- Collar -->
+                <path d="M155 75 L200 95 L245 75 L255 105 L200 125 L145 105 Z" fill="#171717"/>
+                <!-- Shoulders & Sleeves -->
+                <path d="M145 105 L75 135 L50 295 L92 305 L118 180" fill="#141414"/>
+                <path d="M255 105 L325 135 L350 295 L308 305 L282 180" fill="#141414"/>
+                <!-- Torso -->
+                <path d="M118 165 L118 365 L282 365 L282 165 L255 105 L200 125 L145 105 Z" fill="#181818"/>
+                <!-- Center Zipper -->
+                <line x1="200" y1="125" x2="200" y2="365" stroke="#ccff00" stroke-width="2.5"/>
+                <!-- Cargo Pockets -->
+                <rect x="134" y="245" width="52" height="68" fill="#111"/>
+                <rect x="134" y="245" width="52" height="18" fill="#222"/>
+                <rect x="214" y="245" width="52" height="68" fill="#111"/>
+                <rect x="214" y="245" width="52" height="18" fill="#222"/>
+                <!-- Chest Straps -->
+                <rect x="136" y="160" width="46" height="12" stroke="#ccff00"/>
+                <rect x="218" y="160" width="46" height="12" stroke="#ccff00"/>
+              </g>
+              <text x="24" y="425" fill="#ccff00" font-family="JetBrains Mono, monospace" font-size="12">SPEC // SHELL-04 NYLON TECH</text>
+              <text x="24" y="442" fill="#888888" font-family="JetBrains Mono, monospace" font-size="11">FIT: BOXY CROPPED · TALLA L</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pilares / Categorías -->
+    <section id="categorias" class="pillars">
+      <div class="container">
+        <div class="section-head">
+          <span class="mono-tag">[002] PILARES DEL CATÁLOGO</span>
+          <h2>TRES EJES ESTÉTICOS</h2>
+        </div>
+        <div class="pillars__grid">
+          <article class="pillar-card" data-filter-trigger="archivo">
+            <span class="pillar-num">01</span>
+            <h3>ARCHIVO</h3>
+            <p>Piezas de diseño experimental, sastrería técnica, cortes asimétricos y referencias de pasarela de culto de finales de los 90s y 2000s.</p>
+            <span class="pillar-link">Filtrar Archivo →</span>
+          </article>
+          <article class="pillar-card" data-filter-trigger="streetwear">
+            <span class="pillar-num">02</span>
+            <h3>STREETWEAR</h3>
+            <p>Algodón de alto gramaje, hoodies boxy, cargos multipocket, gráficos serigrafiados y siluetas oversize nacidas en la calle.</p>
+            <span class="pillar-link">Filtrar Streetwear →</span>
+          </article>
+          <article class="pillar-card" data-filter-trigger="vintage">
+            <span class="pillar-num">03</span>
+            <h3>VINTAGE</h3>
+            <p>Prendas con pátina real: denim desgastado, chaquetas de cuero, camisetas fade-out y workwear clásico seleccionado a mano.</p>
+            <span class="pillar-link">Filtrar Vintage →</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo con Filtros y Buscador -->
+    <section id="catalogo" class="catalog">
+      <div class="container">
+        <div class="catalog__header">
+          <div>
+            <span class="mono-tag">[003] INVENTARIO ACTIVO</span>
+            <h2>CATÁLOGO DE PRENDAS</h2>
+          </div>
+
+          <div class="catalog__controls">
+            <div class="filter-group" role="tablist" aria-label="Filtrar prendas por estilo">
+              <button class="filter-btn active" data-filter="all">Todo</button>
+              <button class="filter-btn" data-filter="archivo">Archivo</button>
+              <button class="filter-btn" data-filter="streetwear">Streetwear</button>
+              <button class="filter-btn" data-filter="vintage">Vintage</button>
+              <button class="filter-btn" data-filter="accesorios">Accesorios / Otros</button>
+            </div>
+
+            <div class="search-sort">
+              <input type="search" id="searchInput" placeholder="Buscar prenda, talla, año..." aria-label="Buscar en catálogo" />
+              <select id="sortSelect" aria-label="Ordenar catálogo">
+                <option value="featured">Destacados</option>
+                <option value="price-asc">Precio: menor a mayor</option>
+                <option value="price-desc">Precio: mayor a menor</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog__meta">
+          <p id="resultsCounter">Mostrando 9 prendas</p>
+          <p class="mono-hint">Tip: Añade prendas a tu selección para probarlas en tu cita.</p>
+        </div>
+
+        <!-- Grid dinámico de productos -->
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- Sección de Agendamiento -->
+    <section id="agendar" class="booking">
+      <div class="container booking__grid">
+        <div class="booking__info">
+          <span class="mono-tag">[004] SHOWROOM &amp; STYLING</span>
+          <h2>AGENDA TU CITA PRIVADA</h2>
+          <p>
+            Trabajamos bajo cita previa para ofrecerte asesoría de styling, revisión de detalles de archivo y prueba de prendas sin prisas. También puedes agendar videollamada de inspección si compras desde otra ciudad.
+          </p>
+
+          <ul class="booking__perks">
+            <li><strong>Showroom Presencial:</strong> Prueba directa de prendas y ajuste de siluetas.</li>
+            <li><strong>Video-Inspección 1:1:</strong> Revisión en vivo de costuras, etiquetas y medidas exactas.</li>
+            <li><strong>Reserva Temporal:</strong> Bloqueamos tus prendas seleccionadas durante 24h previas a tu cita.</li>
+          </ul>
+
+          <div class="selected-preview" id="bookingSelectionBox">
+            <div class="selected-preview__head">
+              <span>PRENDAS VINCULADAS A TU CITA</span>
+              <button type="button" id="clearSelectionBtn" class="text-btn">Limpiar</button>
+            </div>
+            <div id="bookingSelectedList" class="selected-preview__list">
+              <p class="muted">Aún no has seleccionado prendas del catálogo (opcional).</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="booking__form" id="bookingForm">
+          <h3>RESERVAR SESIÓN</h3>
+
+          <div class="form-row">
+            <label for="clientName">Nombre o Alias *</label>
+            <input type="text" id="clientName" name="clientName" required placeholder="Ej. Mateo / @mateo.raw" />
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-row">
+              <label for="clientContact">WhatsApp o Email *</label>
+              <input type="text" id="clientContact" name="clientContact" required placeholder="+593 99 000 0000" />
+            </div>
+            <div class="form-row">
+              <label for="sessionType">Modalidad *</label>
+              <select id="sessionType" name="sessionType" required>
+                <option value="Showroom Presencial">Showroom Presencial</option>
+                <option value="Videollamada de Inspección">Videollamada de Inspección</option>
+                <option value="Styling Personalizado">Styling Personalizado</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-row">
+              <label for="appointmentDate">Fecha *</label>
+              <input type="date" id="appointmentDate" name="appointmentDate" required />
+            </div>
+            <div class="form-row">
+              <label for="appointmentTime">Horario *</label>
+              <select id="appointmentTime" name="appointmentTime" required>
+                <option value="11:00">11:00 AM</option>
+                <option value="13:00">01:00 PM</option>
+                <option value="15:30">03:30 PM</option>
+                <option value="17:30">05:30 PM</option>
+                <option value="19:00">07:00 PM</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label for="styleInterest">Estilo principal de interés</label>
+            <select id="styleInterest" name="styleInterest">
+              <option value="Mixto (Archivo + Streetwear + Vintage)">Mixto (Archivo + Streetwear + Vintage)</option>
+              <option value="Archivo">Archivo</option>
+              <option value="Streetwear">Streetwear</option>
+              <option value="Vintage">Vintage</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="clientNotes">Notas / Tallas habituales</label>
+            <textarea id="clientNotes" name="clientNotes" rows="3" placeholder="Ej. Busco pantalones cargo talla 32 o chaquetas boxy fit..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full">Confirmar Agendamiento</button>
+        </form>
+      </div>
+
+      <!-- Historial local de citas agendadas -->
+      <div class="container appointments-history" id="appointmentsSection">
+        <div class="appointments-history__head">
+          <h3>TUS CITAS AGENDADAS EN ESTE DISPOSITIVO</h3>
+          <span class="mono-tag">GUARDADO LOCAL</span>
+        </div>
+        <div id="appointmentsList" class="appointments-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="#inicio" class="logo">ZAZ<span>®</span></a>
+        <p class="muted">Archivo · Streetwear · Vintage — Curaduría independiente de prendas urbanas.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#categorias">Curaduría</a>
+        <a href="#agendar">Agendar</a>
+      </div>
+      <p class="mono-tag">© 2026 ZAZ STUDIO. TODOS LOS DERECHOS RESERVADOS.</p>
+    </div>
+  </footer>
+
+  <!-- Modal Detalle de Prenda -->
+  <div class="modal" id="productModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__content">
+      <button class="modal__close" data-close-modal aria-label="Cerrar detalle">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Drawer Selección de Prendas -->
+  <aside class="drawer" id="selectionDrawer" aria-hidden="true">
+    <div class="drawer__backdrop" id="closeDrawerBackdrop"></div>
+    <div class="drawer__panel">
+      <div class="drawer__head">
+        <h3>SELECCIÓN PARA CITA</h3>
+        <button id="closeDrawerBtn" aria-label="Cerrar panel">✕</button>
+      </div>
+      <div class="drawer__body" id="drawerList"></div>
+      <div class="drawer__foot">
+        <div class="drawer__total">
+          <span>Estimado piezas:</span>
+          <strong id="drawerTotal">$0 USD</strong>
+        </div>
+        <a href="#agendar" class="btn btn--primary btn--full" id="goToBookingBtn">Agendar con estas prendas</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
